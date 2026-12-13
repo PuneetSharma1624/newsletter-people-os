@@ -18,11 +18,11 @@
   },
   "last_send": {
     "event_name": "schedule",
-    "run_id": "49002918157",
-    "issue_date": "2026-12-12",
+    "run_id": "49135368116",
+    "issue_date": "2026-12-13",
     "status": "failure",
-    "ist_time": "2026-12-12 23:03:48 IST",
-    "utc_time": "2026-12-12 17:33:48Z",
+    "ist_time": "2026-12-13 22:24:19 IST",
+    "utc_time": "2026-12-13 16:54:19Z",
     "send_live": "true (scheduled)"
   }
 }
